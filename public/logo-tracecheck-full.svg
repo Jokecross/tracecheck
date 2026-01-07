@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="100" viewBox="0 0 400 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient principal cyan → emerald -->
+    <linearGradient id="shieldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+    
+    <!-- Gradient pour le check -->
+    <linearGradient id="checkGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#a5f3fc" />
+    </linearGradient>
+    
+    <!-- Gradient pour le texte -->
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+    
+    <!-- Glow effect -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="0.3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Logo icon -->
+  <g transform="translate(10, 18) scale(2)">
+    <!-- Bouclier - forme principale -->
+    <path
+      d="M16 2L4 7V14.5C4 22 9.5 28.5 16 30C22.5 28.5 28 22 28 14.5V7L16 2Z"
+      fill="url(#shieldGradient)"
+      filter="url(#glow)"
+    />
+    
+    <!-- Bouclier - intérieur sombre -->
+    <path
+      d="M16 4.5L6 8.5V14.5C6 20.5 10.5 26 16 27.5C21.5 26 26 20.5 26 14.5V8.5L16 4.5Z"
+      fill="#0a0a0a"
+      fill-opacity="0.8"
+    />
+    
+    <!-- Checkmark -->
+    <path
+      d="M10.5 15.5L14.5 19.5L22 11.5"
+      stroke="url(#checkGradient)"
+      stroke-width="2.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      fill="none"
+    />
+  </g>
+  
+  <!-- Text "TraceCheck" -->
+  <text x="90" y="62" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="36" font-weight="700" fill="#fafafa">
+    Trace<tspan fill="url(#textGradient)">Check</tspan>
+  </text>
+</svg>
+
